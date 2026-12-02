@@ -1,4 +1,4 @@
-package negocio;
+package classes;
 
 public class Cientista extends Habitante {
     private static final long serialVersionUID = 1L;

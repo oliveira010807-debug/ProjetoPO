@@ -1,4 +1,4 @@
-package negocio;
+package classes;
 
 public class Explorador extends Habitante {
     private static final long serialVersionUID = 1L;
