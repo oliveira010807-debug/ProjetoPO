@@ -5,8 +5,8 @@
             "type": "java",
             "name": "Executar Aplicacao",
             "request": "launch",
-            "mainClass": "apresentacao.Aplicacao",
-            "projectName": "ColoniasEspaciais",
+            "mainClass": ".Main",
+            "projectName": "ProjetoPO",
             "console": "integratedTerminal",
             "vmArgs": "-Dfile.encoding=UTF-8 -Dstdout.encoding=UTF-8 -Dstdin.encoding=UTF-8"
         }
