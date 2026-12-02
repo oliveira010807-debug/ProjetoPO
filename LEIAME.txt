@@ -1,0 +1,23 @@
+COLÓNIAS ESPACIAIS - Programação com Objetos 2026/2027
+
+COMO ABRIR NO VS CODE
+1. Instalar a extensão "Extension Pack for Java" (Microsoft).
+2. File > Open Folder... e escolher esta pasta (ColoniasEspaciais).
+3. Abrir src/apresentacao/Aplicacao.java e clicar em "Run" por cima do main
+   (ou carregar em F5).
+
+LOGIN INICIAL
+   admin@colonias.pt / admin
+
+ESTRUTURA
+   src/negocio        -> back-end
+   src/apresentacao   -> front-end (modo texto)
+   teste/negocio      -> testes JUnit 5 (opcional; requer JUnit no classpath)
+
+O ficheiro dados.dat (persistência) é criado na pasta do projeto.
+Se alterares atributos das classes, apaga o dados.dat.
+
+COMPILAR SEM VS CODE
+   mkdir out
+   javac -encoding UTF-8 -d out src/negocio/*.java src/apresentacao/*.java
+   java -cp out apresentacao.Aplicacao
