@@ -15,4 +15,5 @@ public class Cientista extends Habitante {
     @Override public String getCaracteristica() { return areaCientifica; }
     @Override public String getRotuloCaracteristica() { return "Área científica principal"; }
     @Override public void setCaracteristica(String valor) { this.areaCientifica = Validacao.texto(valor, "Área científica"); }
+
 }

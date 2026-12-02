@@ -8,4 +8,5 @@ public class Administrador extends Utilizador {
     }
 
     @Override public String getPapel() { return "Administrador"; }
+
 }
