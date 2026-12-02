@@ -2,7 +2,7 @@ package classes;
 
 import java.io.Serializable;
 
-/** Classe base de todos os utilizadores do sistema (autenticáveis por email + palavra-passe). */
+
 public abstract class Utilizador implements Serializable {
     private static final long serialVersionUID = 1L;
 

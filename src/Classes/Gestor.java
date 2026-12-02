@@ -23,7 +23,7 @@ public class Gestor extends Utilizador {
     public Colonia getColonia() { return colonia; }
     public List<Missao> getMissoes() { return Collections.unmodifiableList(missoes); }
 
-    /** Número de missões que supervisiona (calculado). */
+    
     public int getNumMissoes() { return missoes.size(); }
 
     void adicionarMissao(Missao m) { missoes.add(m); }
