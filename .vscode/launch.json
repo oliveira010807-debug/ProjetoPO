@@ -5,7 +5,7 @@
             "type": "java",
             "name": "Executar Aplicacao",
             "request": "launch",
-            "mainClass": ".Main",
+            "mainClass": "frontend.Aplicacao",
             "projectName": "ProjetoPO",
             "console": "integratedTerminal",
             "vmArgs": "-Dfile.encoding=UTF-8 -Dstdout.encoding=UTF-8 -Dstdin.encoding=UTF-8"
