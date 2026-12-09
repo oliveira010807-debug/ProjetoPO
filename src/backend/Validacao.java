@@ -1,6 +1,6 @@
-package backend;
+package negocio;
 
-
+/** Métodos utilitários de validação de dados de entrada. */
 final class Validacao {
     private Validacao() { }
 
@@ -26,4 +26,3 @@ final class Validacao {
         return valor;
     }
 }
-

@@ -1,4 +1,4 @@
-package backend;
+package negocio;
 
 import java.util.ArrayList;
 import java.util.Collections;
@@ -29,7 +29,7 @@ public class Colonia implements java.io.Serializable {
     public List<Habitante> getHabitantes() { return Collections.unmodifiableList(habitantes); }
     public List<Missao> getMissoes() { return Collections.unmodifiableList(missoes); }
 
-    
+    /** Número de missões concluídas (calculado). */
     public int getNumMissoesConcluidas() {
         return (int) missoes.stream().filter(m -> m.getEstado() == EstadoMissao.CONCLUIDA).count();
     }

@@ -1,4 +1,4 @@
-package backend;
+package negocio;
 
 public class Administrador extends Utilizador {
     private static final long serialVersionUID = 1L;
@@ -8,5 +8,4 @@ public class Administrador extends Utilizador {
     }
 
     @Override public String getPapel() { return "Administrador"; }
-
 }
