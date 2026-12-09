@@ -20,9 +20,9 @@ public class Aplicacao {
 
         int op;
         do {
-            Consola.titulo("GESTÃO DE COLÓNIAS ESPACIAIS");
+            Consola.titulo("GESTAO DE COLONIAS ESPACIAIS");
             System.out.println("1 - Autenticar\n0 - Sair");
-            op = Consola.lerInteiro("Opção: ", 0, 1);
+            op = Consola.lerInteiro("Opcao: ", 0, 1);
             if (op == 1) {
                 try {
                     String email = Consola.lerTexto("Email: ");

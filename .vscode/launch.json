@@ -3,6 +3,13 @@
     "configurations": [
         {
             "type": "java",
+            "name": "Aplicacao",
+            "request": "launch",
+            "mainClass": "frontend.Aplicacao",
+            "projectName": "ProjetoPO_1db0b5cf"
+        },
+        {
+            "type": "java",
             "name": "Executar Aplicacao",
             "request": "launch",
             "mainClass": "frontend.Aplicacao",
