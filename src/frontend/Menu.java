@@ -1,9 +1,9 @@
 package frontend;
 
 import java.util.List;
-import negocio.Colonia;
-import negocio.OperacaoInvalidaException;
-import negocio.Sistema;
+import backend.Colonia;
+import backend.OperacaoInvalidaException;
+import backend.Sistema;
 
 public abstract class Menu {
     protected final Sistema sistema;

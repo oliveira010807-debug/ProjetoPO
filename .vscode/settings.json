@@ -1,6 +1,25 @@
 {
-    "java.project.sourcePaths": ["src"],
-    "java.project.outputPath": "bin",
-    "java.debug.settings.console": "integratedTerminal",
-    "files.encoding": "utf8"
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Executar Aplicacao",
+            "request": "launch",
+            "mainClass": "frontend.Aplicacao",
+            "projectName": "ProjetoPO",
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal",
+            "vmArgs": "-Dfile.encoding=UTF-8 -Dstdout.encoding=UTF-8 -Dstdin.encoding=UTF-8"
+        },
+        {
+            "type": "java",
+            "name": "Debug Aplicacao",
+            "request": "launch",
+            "mainClass": "frontend.Aplicacao",
+            "projectName": "ProjetoPO",
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal",
+            "vmArgs": "-Dfile.encoding=UTF-8 -Dstdout.encoding=UTF-8 -Dstdin.encoding=UTF-8"
+        }
+    ]
 }

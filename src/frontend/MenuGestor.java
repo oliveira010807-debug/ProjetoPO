@@ -1,13 +1,13 @@
 package frontend;
 
-import negocio.Descoberta;
-import negocio.EstadoMissao;
-import negocio.Gestor;
-import negocio.Habitante;
-import negocio.Missao;
-import negocio.OperacaoInvalidaException;
-import negocio.Sistema;
-import negocio.TipoDescoberta;
+import backend.Descoberta;
+import backend.EstadoMissao;
+import backend.Gestor;
+import backend.Habitante;
+import backend.Missao;
+import backend.OperacaoInvalidaException;
+import backend.Sistema;
+import backend.TipoDescoberta;
 
 public class MenuGestor extends Menu {
     private final Gestor gestor;

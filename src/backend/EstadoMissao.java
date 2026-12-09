@@ -1,4 +1,4 @@
-package negocio;
+package backend;
 
 public enum EstadoMissao {
     PLANEADA("Planeada"), EM_CURSO("Em curso"), CONCLUIDA("Concluída");

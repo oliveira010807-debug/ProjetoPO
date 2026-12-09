@@ -1,4 +1,4 @@
-package negocio;
+package backend;
 
 import java.io.Serializable;
 import java.nio.charset.StandardCharsets;

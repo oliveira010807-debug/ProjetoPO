@@ -1,4 +1,4 @@
-package negocio;
+package backend;
 
 public enum TipoDescoberta {
     INFORMACAO_CIENTIFICA("Informação científica"),

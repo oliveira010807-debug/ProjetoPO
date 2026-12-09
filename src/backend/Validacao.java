@@ -1,4 +1,4 @@
-package negocio;
+package backend;
 
 /** Métodos utilitários de validação de dados de entrada. */
 final class Validacao {

@@ -1,8 +1,8 @@
 package frontend;
 
-import negocio.Habitante;
-import negocio.Missao;
-import negocio.Sistema;
+import backend.Habitante;
+import backend.Missao;
+import backend.Sistema;
 
 public class MenuHabitante extends Menu {
     private final Habitante habitante;

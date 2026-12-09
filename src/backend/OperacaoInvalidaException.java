@@ -1,4 +1,4 @@
-package negocio;
+package backend;
 
 /** Exceção usada para sinalizar qualquer operação inválida (dados errados, duplicados, regras violadas). */
 public class OperacaoInvalidaException extends RuntimeException {

@@ -1,11 +1,11 @@
 package frontend;
 
-import negocio.Administrador;
-import negocio.Gestor;
-import negocio.Habitante;
-import negocio.OperacaoInvalidaException;
-import negocio.Sistema;
-import negocio.Utilizador;
+import backend.Administrador;
+import backend.Gestor;
+import backend.Habitante;
+import backend.OperacaoInvalidaException;
+import backend.Sistema;
+import backend.Utilizador;
 
 public class Aplicacao {
 

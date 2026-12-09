@@ -1,9 +1,9 @@
 package frontend;
 
-import negocio.Colonia;
-import negocio.EstadoMissao;
-import negocio.Missao;
-import negocio.Sistema;
+import backend.Colonia;
+import backend.EstadoMissao;
+import backend.Missao;
+import backend.Sistema;
 
 public class MenuAdministrador extends Menu {
 
