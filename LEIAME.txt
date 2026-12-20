@@ -1,5 +1,5 @@
 LOGIN INICIAL
-   admin@colonias.pt / admin
+   admin@gmail.com / admin
 
 
 O ficheiro dados.dat (persistência) é criado na pasta do projeto.

@@ -38,7 +38,7 @@ public class Sistema implements Serializable {
         File f = new File(FICHEIRO);
         if (!f.exists()) {
             Sistema s = new Sistema();
-            s.administradores.add(new Administrador(s.proxAdmin++, "Administrador", "admin@colonias.pt", "admin"));
+            s.administradores.add(new Administrador(s.proxAdmin++, "Administrador", "admin@gmail.com", "admin"));
             return s;
         }
         try (ObjectInputStream in = new ObjectInputStream(new FileInputStream(f))) {
